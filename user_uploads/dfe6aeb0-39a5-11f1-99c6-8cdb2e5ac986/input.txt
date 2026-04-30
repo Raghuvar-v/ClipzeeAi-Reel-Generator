@@ -1,0 +1,6 @@
+file 'shivwallpaper.jpg'
+duration 1
+file 'hanumanwallpaper.jpg'
+duration 1
+file 'wallpapers.jpg'
+duration 1

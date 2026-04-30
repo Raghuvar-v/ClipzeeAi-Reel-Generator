@@ -1,0 +1,10 @@
+ffmpeg -f concat -safe 0 \
+-i "user_uploads/{folder}/input.txt" \
+-i "user_uploads/{folder}/audio.mp3" \
+-filter_complex "[0:v]scale=1080:1920:force_original_aspect_ratio=decrease,\
+pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=black,format=yuv420p[v]" \
+-map "[v]" -map 1:a \
+-c:v libx264 -preset slow -crf 18 \
+-c:a aac -b:a 192k \
+-r 30 -shortest -movflags +faststart \
+"static/reels/{folder}.mp4
