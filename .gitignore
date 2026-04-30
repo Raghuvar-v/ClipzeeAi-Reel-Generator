@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+user_uploads/*
+.env
+done.txt
